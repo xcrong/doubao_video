@@ -23,19 +23,19 @@
 
 ```bash
 # 克隆仓库
-git clone https://github.com/YOUR_USERNAME/doubao-video-rs.git
-cd doubao-video-rs
+git clone https://github.com/xcrong/doubao_video.git
+cd doubao_video
 
 # 构建（发布模式，性能最优）
 cargo build --release
 
-# 可执行文件位于 target/release/doubao-video-rs
+# 可执行文件位于 target/release/doubao-video
 ```
 
-### 使用 Cargo 安装
+### 使用 Cargo 安装（推荐）
 
 ```bash
-cargo install --path .
+cargo install --git https://github.com/xcrong/doubao_video.git
 ```
 
 ## 🚀 使用方法
@@ -44,12 +44,12 @@ cargo install --path .
 
 ```bash
 # 查看帮助信息
-./doubao-video-rs
+./doubao-video
 # 或
 cargo run
 
 # 下载视频
-./doubao-video-rs "https://www.doubao.com/video-sharing?share_id=xxx&video_id=xxx"
+./doubao-video "https://www.doubao.com/video-sharing?share_id=xxx&video_id=xxx"
 # 或
 cargo run -- "https://www.doubao.com/video-sharing?share_id=xxx&video_id=xxx"
 ```
@@ -100,7 +100,7 @@ $ ./doubao-video-rs "https://www.doubao.com/video-sharing?share_id=abc123&video_
 ### 项目结构
 
 ```
-doubao-video-rs/
+doubao_video/
 ├── Cargo.toml          # 项目配置
 ├── Cargo.lock          # 依赖锁定
 ├── src/
@@ -172,7 +172,7 @@ cargo clippy
 
 ## 📮 联系方式
 
-- 问题反馈：[GitHub Issues](https://github.com/YOUR_USERNAME/doubao-video-rs/issues)
+- 问题反馈：[GitHub Issues](https://github.com/xcrong/doubao_video/issues)
 
 ---
 
